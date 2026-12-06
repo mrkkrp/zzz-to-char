@@ -1,8 +1,8 @@
 # Zzz to Char
 
-[![License GPL 3](https://img.shields.io/badge/license-GPL_3-green.svg)](http://www.gnu.org/licenses/gpl-3.0.txt)
+[![License GPL 3](https://img.shields.io/badge/license-GPL_3-green.svg)](https://www.gnu.org/licenses/gpl-3.0.txt)
 [![MELPA](https://melpa.org/packages/zzz-to-char-badge.svg)](https://melpa.org/#/zzz-to-char)
-[![CI](https://github.com/mrkkrp/zzz-to-char/actions/workflows/ci.yaml/badge.svg)](https://github.com/mrkkrp/zzz-to-char/actions/workflows/ci.yaml)
+[![MELPA Stable](https://stable.melpa.org/packages/zzz-to-char-badge.svg)](https://stable.melpa.org/#/zzz-to-char)
 
 This package provides two new commands: `zzz-to-char` and
 `zzz-to-char-up-to-char`, which work like the built-ins `zap-to-char` and
